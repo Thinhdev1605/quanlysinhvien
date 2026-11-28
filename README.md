@@ -94,9 +94,6 @@ java -jar target/quanlysinhvien-0.0.1-SNAPSHOT.jar
 | 5 | `DELETE` | `/api/students/{id}` | Xóa sinh viên theo ID |
 | 6 | `GET` | `/api/students/next-code` | Tự động sinh mã sinh viên tiếp theo (Bonus) |
 
-### 📖 Kiểm thử qua Swagger UI:
-Truy cập: [http://localhost:8080/swagger-ui/index.html](http://localhost:8080/swagger-ui/index.html)
-
 ---
 
 ## 🌐 4. GIAO DIỆN NGƯỜI DÙNG
